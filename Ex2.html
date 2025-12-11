@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Basis-like Hero</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-white text-slate-900">
+  <!-- Navbar -->
+  <header class="border-b border-slate-100">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <div class="flex items-center gap-2">
+        <div class="flex h-8 w-8 items-center justify-center rounded-md bg-slate-900">
+          <span class="text-sm font-semibold text-white">BT</span>
+        </div>
+        <span class="text-lg font-semibold tracking-tight">Basis Theory</span>
+      </div>
+
+      <nav class="hidden items-center gap-8 text-sm text-slate-600 md:flex">
+        <button class="inline-flex items-center gap-1 hover:text-slate-900">
+          <span>Use Cases</span>
+          <span class="text-xs">▾</span>
+        </button>
+        <button class="inline-flex items-center gap-1 hover:text-slate-900">
+          <span>Solutions</span>
+          <span class="text-xs">▾</span>
+        </button>
+        <a href="#" class="hover:text-slate-900">Why Basis Theory</a>
+        <a href="#" class="hover:text-slate-900">Pricing</a>
+        <a href="#" class="hover:text-slate-900">Blog</a>
+        <a href="#" class="hover:text-slate-900">Docs ↗</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#" class="text-sm font-medium text-slate-700 hover:text-slate-900">Login</a>
+        <a href="#"
+           class="rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800">
+          Get a demo
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="mx-auto flex max-w-6xl flex-col items-start gap-8 px-6 py-16 lg:flex-row lg:items-center">
+    <!-- Left text -->
+    <section class="max-w-xl space-y-6">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">
+        Built to keep<br />
+        customers<br />
+        transacting
+      </h1>
+
+      <p class="text-base leading-relaxed text-slate-600">
+        More than a token vault—Basis Theory routes, tokenizes, and optimizes your payments
+        to drive conversion, resilience, and retention.
+      </p>
+
+      <div class="flex gap-4 text-sm font-medium text-slate-700">
+        <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-1 py-1">
+          <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+          <span>Boost authorization rates</span>
+        </div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-1 py-1">
+          <span class="h-2 w-2 rounded-full bg-sky-500"></span>
+          <span>Reduce churn</span>
+        </div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-1 py-1">
+          <span class="h-2 w-2 rounded-full bg-indigo-500"></span>
+          <span>Route to any PSP</span>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="#"
+           class="inline-flex items-center justify-center rounded-full bg-teal-400 px-5 py-2.5 text-sm font-semibold text-slate-900 hover:bg-teal-300">
+          Request a demo →
+        </a>
+        <a href="#"
+           class="inline-flex items-center justify-center rounded-full border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-800 hover:bg-slate-50">
+          Start implementing
+        </a>
+      </div>
+    </section>
+
+    <section class="relative mt-6 w-full max-w-xl lg:mt-0">
+      <div class="relative mx-auto h-64 w-full max-w-md rounded-3xl border border-slate-100 bg-slate-50 shadow-sm">
+        <div class="absolute inset-8 rounded-2xl border border-slate-200 bg-white"></div>
+        <div class="absolute inset-16 flex items-center justify-center">
+          <div class="rounded-2xl bg-slate-900 p-5 shadow-lg">
+            <div class="h-16 w-16 rounded-xl bg-teal-400"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <section class="bg-black py-12">
+    <div class="mx-auto max-w-6xl px-6">
+
+      <div class="mb-10 text-center">
+        <div class="text-white text-sm font-medium tracking-wide">
+          Innovative merchants work with Basis Theory Payment Vault
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 items-center">
+
+        <div class="flex items-center justify-center p-4 bg-white/10 rounded-lg hover:bg-white/20 transition-colors">
+          <div class="text-white font-semibold text-lg">Stripe</div>
+        </div>
+        
+
+        <div class="flex items-center justify-center p-4 bg-white/10 rounded-lg hover:bg-white/20 transition-colors">
+          <div class="text-white font-semibold text-lg">Braintree</div>
+        </div>
+        
+
+        <div class="flex items-center justify-center p-4 bg-white/10 rounded-lg hover:bg-white/20 transition-colors">
+          <div class="text-white font-semibold text-lg">Adyen</div>
+        </div>
+        
+        <div class="flex items-center justify-center p-4 bg-white/10 rounded-lg hover:bg-white/20 transition-colors">
+          <div class="text-white font-semibold text-lg">Checkout</div>
+        </div>
+
+        <div class="flex items-center justify-center p-4 bg-white/10 rounded-lg hover:bg-white/20 transition-colors">
+          <div class="text-white font-semibold text-lg">PayPal</div>
+        </div>
+
+        <div class="flex items-center justify-center p-4 bg-white/10 rounded-lg hover:bg-white/20 transition-colors">
+          <div class="text-white font-semibold text-lg">Square</div>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <div class="text-white/70 text-sm">
+          And 50+ other payment providers and platforms
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
